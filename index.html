@@ -2422,7 +2422,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "2. Jan. 2027, 05:01 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:29 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2434,6 +2434,56 @@ const STUDIES = [
     sum:"Modellgestützte Kosteneffektivitätsanalyse in einer polnischen Intensivstation: Berechnet wurde der inkrementelle Kostenvorteil einer zusätzlichen Pflegestunde pro Patient und Tag zur Vermeidung von Tagen mit neuen Druckgeschwüren.",
     result:"Eine 1-Stunden-Steigerung der Pflegepersonalstunden pro Patient und Tag kostete EUR 60.930,45 pro Jahr und vermied 1,357 HAPU-Tage (ICER EUR 44.890,99 pro vermiedenem HAPU-Tag). Die Einsparungen durch vermiedene Behandlungskosten deckten nur 1,9 % der Interventionskosten ab.",
     transfer:"Polnisches Krankenhaus mit vollständiger Datendokumentation, übertragbar auf deutsches System"
+  },
+  {
+    journal:"Colorectal Dis", year:"2027", pmid:"43234800",
+    author:"Pata F et al.", pubdate:"Jan. 2027",
+    added:"23.12.2026", doi:"10.1111/codi.70723",
+    pubtype:["Journal Article"], errata:[],
+    title:"Pruritus ani in Europa: Hohe Praxis-Heterogenität trotz verfügbarer Ressourcen",
+    sum:"Querschnittsbefragung von 415 europäischen Chirurgen (246 Fachleute, 169 Allgemeine) zur Diagnostik und Behandlung von Pruritus ani mit 37-Item-Fragebogen zur Erfassung von Ressourcen, Strategien und Wissensstand.",
+    result:"Großer Unterschied bei Managementstrategien trotz verfügbarer Diagnostik: Stuhlkulturen (72,3 %), Perianale Abstriche (58,3 %), Scotch-Tape-Test (54,0 %); Initialbehandlung mit Zinkoxid (56,6 %), Topischen Korticosteroiden (50,1 %), Emolientien (41,7 %); Zweitleinien bei 38,3 %; Klassifikationssysteme nur in 29,6 % bekannt, institutionelle Protokolle in 5,3 %. Über die Hälfte fordert Fortbildung.",
+    transfer:"Europa; 37 % der Befragten deutsche Fachsprache, aber Gesamtergebnis zeigt Versorgungsvariabilität über Ländergrenzen."
+  },
+  {
+    journal:"Front Immunol", year:"2026", pmid:"43260041",
+    author:"Li D et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fimmu.2026.2042503",
+    pubtype:["Journal Article", "Network Meta-Analysis", "Systematic Review"], errata:[],
+    title:"JAK-Inhibitoren bei schwerem Haarausfall: Netzwerk-Metaanalyse zur Wirksamkeit und Sicherheit",
+    sum:"Frequentistische Netzwerk-Metaanalyse von acht Registrierungsstudien (4.069 Patienten) mit approbierten oralen JAK-Inhibitoren in schwerer Alopecia areata; Vergleich von Upadacitinib, Deuruxolitinib und Ritlecitinib gegen Placebo über 24 Wochen.",
+    result:"Alle aktiven Behandlungen signifikant besser als Placebo; Upadacitinib 30 mg und Deuruxolitinib 8 mg zeigten höchste P-Scores für SALT ≤20 (90,05 bzw. 90,38), aber erhöhte Nebenwirkungsrisiken (OR 1,53 bzw. 1,59). Upadacitinib 15 mg und Ritlecitinib 50 mg zeigten günstigeres Nutzen-Risiko-Profil. Gewissheit der indirekten Vergleiche niedrig bis moderat.",
+    transfer:"Registrierungsstudien; Ergebnisse international anwendbar, aber indirekte Vergleiche mit Vorsicht zu interpretieren."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43259860",
+    author:"Gao J et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.1962674",
+    pubtype:["Journal Article"], errata:[],
+    title:"Dermatologischer Ultraschall aus Patientensicht: Bedeutung hängt von klinischem Nutzen ab",
+    sum:"Qualitative Studie mit 35 konsekutiven Patienten in einer chinesischen Dermatologie-Poliklinik zu Verständnis, wahrgenommener Wert, Barrieren und Serviceerwartungen zur dermatologischen Sonographie in vier häufigen Szenarien (Gefäßläsionen, Masse, Hidradenitis, Narben).",
+    result:"Fünf übergreifende Themen: Verständnis durch klinischen Zweck; Sichtbarmachen von Subsurface-Erkrankung und Reduktion von Unsicherheit; Wertschätzung nur wenn Befunde therapeutische Entscheidungen lenken; finanzielle, logistische, Datenschutz- und Betreuungsbarrieren; Präferenz für integrierte, bildgestützte Kommunikation. Nutzen hing konsistent von Erklärung, Visualisierung, Zugang und Entscheidungsbezug ab.",
+    transfer:"China; zeigt universelle Kommunikationsprinzipien für Ultraschall-Integration in Versorgung."
+  },
+  {
+    journal:"J Dermatolog Treat", year:"2026", pmid:"43181439",
+    author:"Dattola A et al.", pubdate:"13.12.2026",
+    added:"13.12.2026", doi:"10.1080/09546634.2026.2770430",
+    pubtype:["Journal Article", "Multicenter Study", "Observational Study"], errata:[],
+    title:"Ruxolitinib-Creme bei Vitiligo: Dauerhaft verbesserte Gesichts- und Gesamtkörper-Repigmentierung über 76 Wochen",
+    sum:"Reale-Welt-Studie mit 1.113 Patienten aus neun italienischen Zentren zu zweimal täglicher Ruxolitinib-Behandlung von nicht-segmentaler Vitiligo mit Erfassung von Vitiligo Area Scoring Index und Dermatology Life Quality Index über bis zu 76 Wochen.",
+    result:"Gesichtsrepigmentierung (F-VASI75): 29,7 % bei Woche 24, 51,6 % bei Woche 52, 58,7 % bei Woche 76; Gesamtkörper-VASI50: 19,1 %, 40,2 % und 83,8 %. DLQI verbesserte sich um median 5,0 Punkte; 67,4 % erreichten klinisch relevante Verbesserung. Gesichts- und Gesamtkörper-Repigmentierung waren unabhängig (rho 0,038–0,126), sollten also separat überwacht werden.",
+    transfer:"Italien, Real-World-Daten aus neun dermatologischen Zentren."
+  },
+  {
+    journal:"Epidemiol Prev", year:"2026", pmid:"43230654",
+    author:"Giometto S et al.", pubdate:"Nov. 2026",
+    added:"23.12.2026", doi:"10.19191/EP26.6.A1071.119",
+    pubtype:["Journal Article"], errata:[],
+    title:"Schuppenflechten-Biologika: Adhärenz-Pfade und Geschlechtsdifferenzen in Toskana",
+    sum:"Retrospektive Kohortenstudie mit 1.837 Patienten in der Toskana, die 2011–2016 erstmals Etanercept, Infliximab, Adalimumab, Ustekinumab oder Secukinumab erhielten, mit dreiähriger Nachbeobachtung und trajektorienbasierter Modellierung der Adhärenz.",
+    result:"Vier Adhärenz-Trajektorien identifiziert: hohe (34 %), moderate, früher Rückgang und später Rückgang (17 %). Weibliches Geschlecht war negativ mit hoher Adhärenz assoziiert; Infliximab und Ustekinumab positiv assoziiert. 53 % waren Frauen, Durchschnittsalter 51,6 Jahre; Adalimumab wurde am häufigsten eingeleitet (41,9 %).",
+    transfer:"Toskana, administrative Krankenversicherungsdaten; System vergleichbar mit deutschem SGB V."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2448,7 +2498,7 @@ const RADAR_FRISTEN = [];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "01.01.2027";
+const ZUL_STAND = "02.01.2027";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
