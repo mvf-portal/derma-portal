@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "pmid": "43261443",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Wieczorek-Wójcik B et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.2006176",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polnisches Krankenhaus mit vollständiger Datendokumentation, übertragbar auf deutsches System",
+  "title": "Pflegepersonalaufstockung reduziert Druckgeschwüre um 1,36 Tage pro Jahr pro ICU",
+  "sum": "Modellgestützte Kosteneffektivitätsanalyse in einer polnischen Intensivstation: Berechnet wurde der inkrementelle Kostenvorteil einer zusätzlichen Pflegestunde pro Patient und Tag zur Vermeidung von Tagen mit neuen Druckgeschwüren.",
+  "result": "Eine 1-Stunden-Steigerung der Pflegepersonalstunden pro Patient und Tag kostete EUR 60.930,45 pro Jahr und vermied 1,357 HAPU-Tage (ICER EUR 44.890,99 pro vermiedenem HAPU-Tag). Die Einsparungen durch vermiedene Behandlungskosten deckten nur 1,9 % der Interventionskosten ab.",
+  "aufgenommen": "2027-01-02"
+ }
+]

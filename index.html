@@ -2422,9 +2422,20 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "27. Dec. 2026, 17:05 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:01 Uhr";
 const SNAP_STATUS = "neu";
-const STUDIES = [];
+const STUDIES = [
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43261443",
+    author:"Wieczorek-Wójcik B et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.2006176",
+    pubtype:["Journal Article"], errata:[],
+    title:"Pflegepersonalaufstockung reduziert Druckgeschwüre um 1,36 Tage pro Jahr pro ICU",
+    sum:"Modellgestützte Kosteneffektivitätsanalyse in einer polnischen Intensivstation: Berechnet wurde der inkrementelle Kostenvorteil einer zusätzlichen Pflegestunde pro Patient und Tag zur Vermeidung von Tagen mit neuen Druckgeschwüren.",
+    result:"Eine 1-Stunden-Steigerung der Pflegepersonalstunden pro Patient und Tag kostete EUR 60.930,45 pro Jahr und vermied 1,357 HAPU-Tage (ICER EUR 44.890,99 pro vermiedenem HAPU-Tag). Die Einsparungen durch vermiedene Behandlungskosten deckten nur 1,9 % der Interventionskosten ab.",
+    transfer:"Polnisches Krankenhaus mit vollständiger Datendokumentation, übertragbar auf deutsches System"
+  },
+];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
@@ -2437,15 +2448,21 @@ const RADAR_FRISTEN = [];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "";
+const ZUL_STAND = "01.01.2027";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
+const ZUL_ZULASSUNG = 0;
+const ZUL_FDA = 0;
+const ZUL_DIGA = 0;
 // === ZULASSUNG-BLOCK-ENDE ===
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "27. Dec. 2026, 17:05 Uhr";
-const NEWS = [];
+const NEWS_STAND = "02.01.2027";
+const NEWS = [
+  {titel:"S3-Leitlinie Hautkrebsprävention aktualisiert: Fokus auf Sonnenschutz", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/s3-leitlinie-hautkrebspraevention-aktualisiert-fokus-auf-sonnenschutz/"},
+  {titel:"Stigmatisierung junger Psoriasis-Patienten: IFPA startet Kampagne", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/stigmatisierung-junger-psoriasis-patienten-ifpa-startet-kampagne/"},
+];
 // === NEWS-BLOCK-ENDE ===
 
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
@@ -2455,7 +2472,9 @@ const PRESSE = [];
 
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
 // === SELBST-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const SELBST = [];
+const SELBST = [
+  {titel:"Hautkrebs-Screening und Check-up: GBA berät über das aktuelle Früherkennungsangebot", datum:"2026-10-15", url:"/presse/pressemitteilungen-meldungen/1357/", quelle:"G-BA"},
+];
 // === SELBST-BLOCK-ENDE ===
 
 // === CHIPS-BLOCK-START (themenspezifisch) ===
